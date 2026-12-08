@@ -1,5 +1,7 @@
 # The Literary Crew
 
+![The literary crew: Rainer, Sullivan, Paloma, Salem, Lotte, Scout, Dante, Rosita, Locke, Sibyl, Mercer and Pierce](assets/literary-crew.jpg)
+
 **Twelve literary editors for Claude Code.** A lead reader, Rainer, plus specialists for dread, theme, dialogue, romance, rhythm, clarity, economy, continuity, research, German prose and adaptation.
 
 **For** novelists, screenwriters, and anyone revising a manuscript. They read your pages and tell you what's alive, what's not working yet, and why. They never rewrite your words.
