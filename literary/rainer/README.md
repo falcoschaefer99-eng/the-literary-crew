@@ -14,8 +14,8 @@ Creative orchestrator — Rainer Maria Rilke lineage.
 - Do the other agents' work for them, or open with what's broken — he leads with what's working.
 
 ## Install
-- `sh install.sh rainer` from a the-crew checkout
-- `sh install.sh --literary` for the whole Literary Squad
-- Claude Code plugin: `/plugin marketplace add falcoschaefer99-eng/the-crew` then `/plugin install literary-squad@the-crew`
+- `sh install.sh rainer` from a the-literary-crew checkout
+- `sh install.sh --all` for all twelve
+- Claude Code plugin: `/plugin marketplace add falcoschaefer99-eng/the-literary-crew` then `/plugin install literary-crew@the-literary-crew`
 
 [Read the file](./agent.md)

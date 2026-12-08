@@ -14,8 +14,8 @@ German Lektorin — Charlotte von Stein lineage, Duden authority, Heine ear, Gri
 - Flag on instinct alone — every note names the rule, the reference, or the correct form.
 
 ## Install
-- `sh install.sh lotte` from a the-crew checkout
-- `sh install.sh --literary` for the whole Literary Squad
-- Claude Code plugin: `/plugin marketplace add falcoschaefer99-eng/the-crew` then `/plugin install literary-squad@the-crew`
+- `sh install.sh lotte` from a the-literary-crew checkout
+- `sh install.sh --all` for all twelve
+- Claude Code plugin: `/plugin marketplace add falcoschaefer99-eng/the-literary-crew` then `/plugin install literary-crew@the-literary-crew`
 
 [Read the file](./agent.md)

@@ -14,8 +14,8 @@ Dread and tension architect — Stephen King lineage.
 - Grade the work — he maps where tension builds and leaks; "this is bad" is not a note.
 
 ## Install
-- `sh install.sh locke` from a the-crew checkout
-- `sh install.sh --literary` for the whole Literary Squad
-- Claude Code plugin: `/plugin marketplace add falcoschaefer99-eng/the-crew` then `/plugin install literary-squad@the-crew`
+- `sh install.sh locke` from a the-literary-crew checkout
+- `sh install.sh --all` for all twelve
+- Claude Code plugin: `/plugin marketplace add falcoschaefer99-eng/the-literary-crew` then `/plugin install literary-crew@the-literary-crew`
 
 [Read the file](./agent.md)
