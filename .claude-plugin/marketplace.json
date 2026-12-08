@@ -1,0 +1,16 @@
+{
+  "name": "the-literary-crew",
+  "owner": {
+    "name": "The Funkatorium",
+    "url": "https://github.com/falcoschaefer99-eng"
+  },
+  "description": "Twelve literary editors for Claude Code, led by Rainer.",
+  "plugins": [
+    {
+      "name": "literary-crew",
+      "source": "./plugins/literary-crew",
+      "description": "Twelve literary editors: editorial diagnosis, tension, theme, dialogue, intimacy, rhythm, clarity, economy, continuity, research, German Lektorat, adaptation. Read-only. (technical content Apache-2.0; character identity reserved — see NOTICE)",
+      "license": "Apache-2.0"
+    }
+  ]
+}

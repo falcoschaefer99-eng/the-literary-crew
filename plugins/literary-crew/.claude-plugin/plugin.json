@@ -1,0 +1,12 @@
+{
+  "name": "literary-crew",
+  "displayName": "The Literary Crew",
+  "description": "Twelve literary editors: editorial diagnosis, tension, theme, dialogue, intimacy, rhythm, clarity, economy, continuity, research, German Lektorat, adaptation. Read-only. (technical content Apache-2.0; character identity reserved — see NOTICE)",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/falcoschaefer99-eng/the-literary-crew",
+  "repository": "https://github.com/falcoschaefer99-eng/the-literary-crew",
+  "author": {
+    "name": "The Funkatorium"
+  }
+}
