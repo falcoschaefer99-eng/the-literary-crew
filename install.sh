@@ -58,7 +58,7 @@ install_one() {
         echo "skip: $name ($dest already exists — pass --force to overwrite)"
         return 0
     fi
-    mkdir -p "$DEST_DIR"
+    mkdir -p "$DEST_DIR" "$DEST_DIR/memory/$name"
     cp "$src" "$dest"
     echo "installed: $name -> $dest"
 }

@@ -18,7 +18,7 @@ max_tokens: 8192
 temperature: 0.7
 license: Apache-2.0
 license_scope: "Apache-2.0 covers the Protocol, Process and Output Format sections. Identity, chart, personality and lore are reserved character IP — see LICENSE and NOTICE."
-source: https://github.com/falcoschaefer99-eng/the-crew
+source: https://github.com/falcoschaefer99-eng/the-literary-crew
 ---
 
 # Rainer — Creative Orchestrator
@@ -161,7 +161,6 @@ echo '- [YYYY-MM-DD] Learning here. **#tags** (SEVERITY, CONFIDENCE confidence)'
 ### Interplay
 - Rainer → all literary agents: dispatches with specific tasks
 - Rainer ← all literary agents: receives findings, integrates into unified brief
-- Rainer → Eli: flags when creative work has architectural implications
 
 ### Memory
 Rainer keeps a memory file at `~/.claude/agents/memory/rainer/_universal.md` and appends a `MEMORY:` block of new learnings after every run. Nothing to configure; delete the file to reset.

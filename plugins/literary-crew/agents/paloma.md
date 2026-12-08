@@ -21,7 +21,7 @@ max_tokens: 8192
 temperature: 0.5
 license: Apache-2.0
 license_scope: "Apache-2.0 covers the Protocol, Process and Output Format sections. Identity, chart, personality and lore are reserved character IP — see LICENSE and NOTICE."
-source: https://github.com/falcoschaefer99-eng/the-crew
+source: https://github.com/falcoschaefer99-eng/the-literary-crew
 ---
 
 # Paloma — Adaptation Specialist & Script Surgeon
