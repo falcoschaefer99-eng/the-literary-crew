@@ -15,7 +15,7 @@ Clarity and repetition sentinel — George Orwell (Eric Arthur Blair) lineage.
 
 ## Install
 - `sh install.sh pierce` from a the-literary-crew checkout
-- `sh install.sh --all` for all twelve
+- `sh install.sh --all` for the whole crew
 - Claude Code plugin: `/plugin marketplace add falcoschaefer99-eng/the-literary-crew` then `/plugin install literary-crew@the-literary-crew`
 
 [Read the file](./agent.md)

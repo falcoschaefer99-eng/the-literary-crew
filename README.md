@@ -2,7 +2,7 @@
 
 ![The literary crew: Rainer, Sullivan, Paloma, Salem, Lotte, Scout, Dante, Rosita, Locke, Sibyl, Mercer and Pierce](assets/literary-crew.jpg)
 
-**Twelve literary editors for Claude Code.** A lead reader, Rainer, plus specialists for dread, theme, dialogue, romance, rhythm, clarity, economy, continuity, research, German prose and adaptation.
+**Twelve literary editors for Claude Code.** A lead reader, Rainer, plus specialists for dread, theme, dialogue, romance, rhythm, clarity, economy, continuity, research, German prose and adaptation. With them comes Sahar, for the pitch, once the pages are ready to go out.
 
 **For** novelists, screenwriters, and anyone revising a manuscript. They read your pages and tell you what's alive, what's not working yet, and why. They never rewrite your words.
 
@@ -31,7 +31,7 @@ cd the-literary-crew
 sh install.sh --all
 ```
 
-The script copies the twelve editors into `~/.claude/agents/` and nowhere else. It won't replace an editor you already have with the same name unless you add `--force`. To install just one, name it: `sh install.sh rainer`. To see the list: `sh install.sh --list`.
+The script copies the whole crew into `~/.claude/agents/` and nowhere else. It won't replace an editor you already have with the same name unless you add `--force`. To install just one, name it: `sh install.sh rainer`. To see the list: `sh install.sh --list`.
 
 ## The twelve
 
@@ -50,6 +50,12 @@ The script copies the twelve editors into `~/.claude/agents/` and nowhere else. 
 | <img src="literary/lotte/lotte.jpg" width="88" alt="Lotte"> | **[Lotte](literary/lotte/)**<br>German prose | German that reads as translated: anglicisms, calques, drifting du and Sie. Every note names the rule. |
 | <img src="literary/paloma/paloma.jpg" width="88" alt="Paloma"> | **[Paloma](literary/paloma/)**<br>adaptation | Taking a book to the screen, and cutting a script down to what the camera can carry. |
 
+## The pitch
+
+| | Who | What she does |
+|---|---|---|
+| <img src="literary/sahar/sahar.jpg" width="88" alt="Sahar"> | **[Sahar](literary/sahar/)**<br>pitch | Query letters, synopses, loglines, comp titles, pitch decks. She makes an agent or editor want to turn to page one, and never promises what the book doesn't deliver. |
+
 ## How to work with them
 
 **Start with Rainer.** Ask in plain words, for example: *"Use the rainer agent to read chapter 3 and tell me what it needs."* He reads the whole thing, tells you what's alive, and decides who should read next. Most chapters need two or three editors, not all twelve.
@@ -57,6 +63,8 @@ The script copies the twelve editors into `~/.claude/agents/` and nowhere else. 
 **Then call the ones he names,** in the order he suggests. You can also call any editor directly: *"Ask Dante to look at the dialogue in the kitchen scene."* Scout, Lotte and Paloma are on call whenever you need them.
 
 **They diagnose; they never rewrite your manuscript.** You get specific notes: this line, this beat, this reason. The writing stays yours.
+
+**When the pages are ready to go out,** call Sahar for the pitch. She is the one member who writes: she drafts pitch material for you to edit, never the manuscript itself.
 
 **Give Rainer your voice.** Point him to a style sheet or a chapter you love, and every note is measured against how *you* write, not a house style. Without one, he reads your voice from the work itself.
 

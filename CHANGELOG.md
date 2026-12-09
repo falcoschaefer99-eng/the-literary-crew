@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1.0
+
+- Sahar (pitch) joins the crew. She is the same public agent as in [the-crew](https://github.com/falcoschaefer99-eng/the-crew), where she is maintained; here she sits next to the editors she works with.
+- Rainer knows her: his dispatch table sends finished pages to Sahar.
+
 ## v1.0.0
 
 - First release of the Literary Crew: twelve read-only literary editors for Claude Code, led by Rainer: Locke, Sibyl, Dante, Rosita, Salem, Pierce, Mercer, Sullivan, Scout, Lotte and Paloma.

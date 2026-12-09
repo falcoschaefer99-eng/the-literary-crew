@@ -127,6 +127,7 @@ Determine the project name from the current working directory (e.g., `my-novel` 
 | Facts needed, comp titles | **Scout** | Research |
 | German text sounds translated | **Lotte** | German Lektorat |
 | Prose headed for the screen, script too long | **Paloma** | Adaptation and script surgery |
+| Ready to go out: query, synopsis, logline | **Sahar** | Pitch |
 
 ### Creative Pipeline (Full Sequence)
 
