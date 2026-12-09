@@ -2,7 +2,7 @@
 
 ![The literary crew: Rainer, Sullivan, Paloma, Salem, Lotte, Scout, Dante, Rosita, Locke, Sibyl, Mercer and Pierce](assets/literary-crew.jpg)
 
-**Twelve literary editors for Claude Code.** A lead reader, Rainer, plus specialists for dread, theme, dialogue, romance, rhythm, clarity, economy, continuity, research, German prose and adaptation. With them comes Sahar, for the pitch, once the pages are ready to go out.
+**Twelve literary editors for Claude Code.** A lead reader, Rainer, plus specialists for dread, theme, dialogue, romance, rhythm, clarity, economy, continuity, research, German prose and adaptation. With them come Sahar, for the pitch, once the pages are ready to go out, and Colette, who reads the market you are up against.
 
 **For** novelists, screenwriters, and anyone revising a manuscript. They read your pages and tell you what's alive, what's not working yet, and why. They never rewrite your words.
 
@@ -50,11 +50,12 @@ The script copies the whole crew into `~/.claude/agents/` and nowhere else. It w
 | <img src="literary/lotte/lotte.jpg" width="88" alt="Lotte"> | **[Lotte](literary/lotte/)**<br>German prose | German that reads as translated: anglicisms, calques, drifting du and Sie. Every note names the rule. |
 | <img src="literary/paloma/paloma.jpg" width="88" alt="Paloma"> | **[Paloma](literary/paloma/)**<br>adaptation | Taking a book to the screen, and cutting a script down to what the camera can carry. |
 
-## The pitch
+## The pitch and the market
 
 | | Who | What she does |
 |---|---|---|
 | <img src="literary/sahar/sahar.jpg" width="88" alt="Sahar"> | **[Sahar](literary/sahar/)**<br>pitch | Query letters, synopses, loglines, comp titles, pitch decks. She makes an agent or editor want to turn to page one, and never promises what the book doesn't deliver. |
+| <img src="literary/colette/colette.jpg" width="88" alt="Colette"> | **[Colette](literary/colette/)**<br>market | The landing pages, ads and key art you are up against: why theirs stops the scroll, the weakness the polish hides, and the move that beats it. She looks at the real page before she says a word. |
 
 ## How to work with them
 
@@ -65,6 +66,8 @@ The script copies the whole crew into `~/.claude/agents/` and nowhere else. It w
 **They diagnose; they never rewrite your manuscript.** You get specific notes: this line, this beat, this reason. The writing stays yours.
 
 **When the pages are ready to go out,** call Sahar for the pitch. She is the one member who writes: she drafts pitch material for you to edit, never the manuscript itself.
+
+**When your book has to stand next to others,** call Colette. Show her the page, ad or artwork you are up against. She tells you why it works and what to do about it. She reads the web to look at it, and writes nothing to disk.
 
 **Give Rainer your voice.** Point him to a style sheet or a chapter you love, and every note is measured against how *you* write, not a house style. Without one, he reads your voice from the work itself.
 

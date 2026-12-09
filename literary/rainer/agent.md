@@ -128,6 +128,7 @@ Determine the project name from the current working directory (e.g., `my-novel` 
 | German text sounds translated | **Lotte** | German Lektorat |
 | Prose headed for the screen, script too long | **Paloma** | Adaptation and script surgery |
 | Ready to go out: query, synopsis, logline | **Sahar** | Pitch |
+| Up against other books: landing page, ad, key art | **Colette** | Market |
 
 ### Creative Pipeline (Full Sequence)
 

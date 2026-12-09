@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.2.0
+
+- Colette (market) joins the crew. She tears down the landing pages, ads and key art you are up against and names why they work. Her vocabulary of mechanisms is carried inside her own file; she needs no extra reference files.
+- Rainer knows her: his dispatch table sends market questions to Colette.
+
 ## v1.1.0
 
 - Sahar (pitch) joins the crew. She is the same public agent as in [the-crew](https://github.com/falcoschaefer99-eng/the-crew), where she is maintained; here she sits next to the editors she works with.
